@@ -65396,6 +65396,28 @@
       "quantity": 0,
       "turnover_best_mkd": 0,
       "total_turnover_mkd": 0
+    },
+    {
+      "date": "2026-11-30",
+      "last_transaction_price": 13450,
+      "max_price": 13450,
+      "min_price": 13450,
+      "average_price": 13450,
+      "percent_change": 0.37,
+      "quantity": 45,
+      "turnover_best_mkd": 605250,
+      "total_turnover_mkd": 605250
+    },
+    {
+      "date": "2026-12-01",
+      "last_transaction_price": 13450,
+      "max_price": 13500,
+      "min_price": 13450,
+      "average_price": 13458.33,
+      "percent_change": 0.06,
+      "quantity": 6,
+      "turnover_best_mkd": 80750,
+      "total_turnover_mkd": 80750
     }
   ]
 }
